@@ -1,0 +1,171 @@
+---
+schema-version: v1.2.3
+id: RFC10076
+title:
+- content: Prioritizing Known-Local IPv6 ULAs Through Address Selection Policy
+  format: text/plain
+  type: main
+link:
+- content: https://www.rfc-editor.org/info/rfc10076
+  type: src
+type: standard
+docid:
+- id: RFC 10076
+  type: IETF
+  primary: true
+- id: 10.17487/RFC10076
+  type: DOI
+docnumber: RFC10076
+date:
+- type: published
+  value: 2026-11
+contributor:
+- person:
+    name:
+      given:
+        forename:
+        - language:
+          - en
+          script:
+          - Latn
+          initial: "N"
+        formatted_initials:
+          content: N.
+          language:
+          - en
+          script:
+          - Latn
+      surname:
+        content: Buraglio
+        language:
+        - en
+        script:
+        - Latn
+      completename:
+        content: N. Buraglio
+        language:
+        - en
+        script:
+        - Latn
+  role:
+  - type: author
+- person:
+    name:
+      given:
+        forename:
+        - language:
+          - en
+          script:
+          - Latn
+          initial: T
+        formatted_initials:
+          content: T.
+          language:
+          - en
+          script:
+          - Latn
+      surname:
+        content: Chown
+        language:
+        - en
+        script:
+        - Latn
+      completename:
+        content: T. Chown
+        language:
+        - en
+        script:
+        - Latn
+  role:
+  - type: author
+- person:
+    name:
+      given:
+        forename:
+        - language:
+          - en
+          script:
+          - Latn
+          initial: J
+        formatted_initials:
+          content: J.
+          language:
+          - en
+          script:
+          - Latn
+      surname:
+        content: Duncan
+        language:
+        - en
+        script:
+        - Latn
+      completename:
+        content: J. Duncan
+        language:
+        - en
+        script:
+        - Latn
+  role:
+  - type: author
+- organization:
+    name:
+    - content: RFC Publisher
+  role:
+  - type: publisher
+- organization:
+    name:
+    - content: RFC Series
+  role:
+  - type: authorizer
+revdate: 2026-11
+language:
+- en
+script:
+- Latn
+abstract:
+- content: <p>This document updates the default address selection algorithm for Internet
+    Protocol Version 6 (IPv6), originally specified in RFC 6724, based on accumulated
+    operational experience. It introduces the concept of "known-local" Unique Local
+    Address (ULA) prefixes within the fd00::/8 block and specifies that ULA-to-ULA
+    communications using such prefixes should be preferred over both IPv4-to-IPv4
+    and GUA-to-GUA (Global Unicast Address) communications in local use scenarios.
+    The document defines mechanisms for nodes to identify and incorporate known-local
+    prefixes into their address selection policy tables. It introduces a requirement
+    to implement Rule 5.5 of RFC 6724 and reduces the default precedence for 6to4
+    addresses. These updates enhance the supportability of typical deployment environments,
+    including automatic and unmanaged configurations, and promote consistent IPv6-over-IPv4
+    precedence behavior for both ULA and GUA within local networks. The document acknowledges
+    that certain atypical deployment models may require explicit configuration to
+    achieve intended operational outcomes.</p>
+  language:
+  - en
+  script:
+  - Latn
+  format: text/html
+relation:
+- type: updates
+  bibitem:
+    id: RFC6724
+    docid:
+    - id: RFC6724
+      type: IETF
+      primary: true
+    formattedref:
+      content: RFC6724
+      format: text/plain
+series:
+- title:
+    content: RFC
+    format: text/plain
+  number: '10076'
+- type: stream
+  title:
+    content: IETF
+    format: text/plain
+keyword:
+- content: IPv6 address selection
+editorialgroup:
+- name: 6man
+ext:
+  schema-version: v1.0.1
+  stream: IETF
