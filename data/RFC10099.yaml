@@ -1,0 +1,206 @@
+---
+schema-version: v1.2.3
+id: RFC10099
+title:
+- content: YANG Metadata Annotation for the Immutable Flag
+  format: text/plain
+  type: main
+link:
+- content: https://www.rfc-editor.org/info/rfc10099
+  type: src
+type: standard
+docid:
+- id: RFC 10099
+  type: IETF
+  primary: true
+- id: 10.17487/RFC10099
+  type: DOI
+docnumber: RFC10099
+date:
+- type: published
+  value: 2026-12
+contributor:
+- person:
+    name:
+      given:
+        forename:
+        - language:
+          - en
+          script:
+          - Latn
+          initial: Q
+        formatted_initials:
+          content: Q.
+          language:
+          - en
+          script:
+          - Latn
+      surname:
+        content: Ma
+        language:
+        - en
+        script:
+        - Latn
+      completename:
+        content: Q. Ma
+        language:
+        - en
+        script:
+        - Latn
+  role:
+  - type: editor
+- person:
+    name:
+      given:
+        forename:
+        - language:
+          - en
+          script:
+          - Latn
+          initial: Q
+        formatted_initials:
+          content: Q.
+          language:
+          - en
+          script:
+          - Latn
+      surname:
+        content: Wu
+        language:
+        - en
+        script:
+        - Latn
+      completename:
+        content: Q. Wu
+        language:
+        - en
+        script:
+        - Latn
+  role:
+  - type: author
+- person:
+    name:
+      given:
+        forename:
+        - language:
+          - en
+          script:
+          - Latn
+          initial: B
+        formatted_initials:
+          content: B.
+          language:
+          - en
+          script:
+          - Latn
+      surname:
+        content: Lengyel
+        language:
+        - en
+        script:
+        - Latn
+      completename:
+        content: B. Lengyel
+        language:
+        - en
+        script:
+        - Latn
+  role:
+  - type: editor
+- person:
+    name:
+      given:
+        forename:
+        - language:
+          - en
+          script:
+          - Latn
+          initial: H
+        formatted_initials:
+          content: H.
+          language:
+          - en
+          script:
+          - Latn
+      surname:
+        content: Li
+        language:
+        - en
+        script:
+        - Latn
+      completename:
+        content: H. Li
+        language:
+        - en
+        script:
+        - Latn
+  role:
+  - type: author
+- organization:
+    name:
+    - content: RFC Publisher
+  role:
+  - type: publisher
+- organization:
+    name:
+    - content: RFC Series
+  role:
+  - type: authorizer
+revdate: 2026-12
+language:
+- en
+script:
+- Latn
+abstract:
+- content: <p>This document defines a mechanism to formally document an existing behavior,
+    implemented by servers of YANG-driven network management protocols (e.g., the
+    Network Configuration Protocol (NETCONF) and RESTCONF), on the immutability of
+    some system-provided nodes, using a YANG metadata annotation called "immutable"
+    to flag which nodes are immutable.</p><p>Clients may use "immutable" annotations
+    provided by the server to know beforehand why certain otherwise valid configuration
+    requests will cause the server to return an error.</p><p>The immutable flag is
+    descriptive, documenting an existing behavior, not prescriptive, dictating server
+    behaviors.</p><p>This document updates RFCs 8040 and 8526.</p>
+  language:
+  - en
+  script:
+  - Latn
+  format: text/html
+relation:
+- type: updates
+  bibitem:
+    id: RFC8040
+    docid:
+    - id: RFC8040
+      type: IETF
+      primary: true
+    formattedref:
+      content: RFC8040
+      format: text/plain
+- type: updates
+  bibitem:
+    id: RFC8526
+    docid:
+    - id: RFC8526
+      type: IETF
+      primary: true
+    formattedref:
+      content: RFC8526
+      format: text/plain
+series:
+- title:
+    content: RFC
+    format: text/plain
+  number: '10099'
+- type: stream
+  title:
+    content: IETF
+    format: text/plain
+keyword:
+- content: immutable flag
+- content: system configuration
+editorialgroup:
+- name: netmod
+ext:
+  schema-version: v1.0.1
+  stream: IETF
