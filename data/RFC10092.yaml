@@ -1,0 +1,251 @@
+---
+schema-version: v1.2.3
+id: RFC10092
+title:
+- content: OAuth Identity and Authorization Chaining Across Domains
+  format: text/plain
+  type: main
+link:
+- content: https://www.rfc-editor.org/info/rfc10092
+  type: src
+type: standard
+docid:
+- id: RFC 10092
+  type: IETF
+  primary: true
+- id: 10.17487/RFC10092
+  type: DOI
+docnumber: RFC10092
+date:
+- type: published
+  value: 2026-12
+contributor:
+- person:
+    name:
+      given:
+        forename:
+        - language:
+          - en
+          script:
+          - Latn
+          initial: A
+        formatted_initials:
+          content: A.
+          language:
+          - en
+          script:
+          - Latn
+      surname:
+        content: Schwenkschuster
+        language:
+        - en
+        script:
+        - Latn
+      completename:
+        content: A. Schwenkschuster
+        language:
+        - en
+        script:
+        - Latn
+  role:
+  - type: author
+- person:
+    name:
+      given:
+        forename:
+        - language:
+          - en
+          script:
+          - Latn
+          initial: P
+        formatted_initials:
+          content: P.
+          language:
+          - en
+          script:
+          - Latn
+      surname:
+        content: Kasselman
+        language:
+        - en
+        script:
+        - Latn
+      completename:
+        content: P. Kasselman
+        language:
+        - en
+        script:
+        - Latn
+  role:
+  - type: author
+- person:
+    name:
+      given:
+        forename:
+        - language:
+          - en
+          script:
+          - Latn
+          initial: K
+        formatted_initials:
+          content: K.
+          language:
+          - en
+          script:
+          - Latn
+      surname:
+        content: Burgin
+        language:
+        - en
+        script:
+        - Latn
+      completename:
+        content: K. Burgin
+        language:
+        - en
+        script:
+        - Latn
+  role:
+  - type: author
+- person:
+    name:
+      given:
+        forename:
+        - language:
+          - en
+          script:
+          - Latn
+          initial: M
+        formatted_initials:
+          content: M.
+          language:
+          - en
+          script:
+          - Latn
+      surname:
+        content: Jenkins
+        language:
+        - en
+        script:
+        - Latn
+      completename:
+        content: M. Jenkins
+        language:
+        - en
+        script:
+        - Latn
+  role:
+  - type: author
+- person:
+    name:
+      given:
+        forename:
+        - language:
+          - en
+          script:
+          - Latn
+          initial: B
+        formatted_initials:
+          content: B.
+          language:
+          - en
+          script:
+          - Latn
+      surname:
+        content: Campbell
+        language:
+        - en
+        script:
+        - Latn
+      completename:
+        content: B. Campbell
+        language:
+        - en
+        script:
+        - Latn
+  role:
+  - type: author
+- person:
+    name:
+      given:
+        forename:
+        - language:
+          - en
+          script:
+          - Latn
+          initial: A
+        formatted_initials:
+          content: A.
+          language:
+          - en
+          script:
+          - Latn
+      surname:
+        content: Parecki
+        language:
+        - en
+        script:
+        - Latn
+      completename:
+        content: A. Parecki
+        language:
+        - en
+        script:
+        - Latn
+  role:
+  - type: author
+- organization:
+    name:
+    - content: RFC Publisher
+  role:
+  - type: publisher
+- organization:
+    name:
+    - content: RFC Series
+  role:
+  - type: authorizer
+revdate: 2026-12
+language:
+- en
+script:
+- Latn
+abstract:
+- content: |-
+    <p>This specification describes a mechanism for preserving identity and
+     authorization information across trust domains that use the OAuth 2.0
+     Framework. A JSON Web Token (JWT) authorization grant, obtained
+     through an intra-domain OAuth 2.0 Token Exchange, facilitates the
+     cross-domain acquisition of an access token. The relevant identity
+     and authorization information is chained throughout the flow by being
+     conveyed in the respective artifacts exchanged at each step of the
+     process. Chaining across multiple domains is achieved by using the
+     same protocol every time a trust domain boundary is crossed.</p>
+  language:
+  - en
+  script:
+  - Latn
+  format: text/html
+series:
+- title:
+    content: RFC
+    format: text/plain
+  number: '10092'
+- type: stream
+  title:
+    content: IETF
+    format: text/plain
+keyword:
+- content: token exchange
+- content: JWT authorization grant
+- content: assertion
+- content: cross-domain
+- content: trust domain
+- content: identity chaining
+- content: authorization chaining
+- content: claims transcription
+- content: workload identity
+editorialgroup:
+- name: oauth
+ext:
+  schema-version: v1.0.1
+  stream: IETF
