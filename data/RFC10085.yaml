@@ -1,0 +1,157 @@
+---
+schema-version: v1.2.3
+id: RFC10085
+title:
+- content: BGP Flow Specification Redirect-to-IP Action
+  format: text/plain
+  type: main
+link:
+- content: https://www.rfc-editor.org/info/rfc10085
+  type: src
+type: standard
+docid:
+- id: RFC 10085
+  type: IETF
+  primary: true
+- id: 10.17487/RFC10085
+  type: DOI
+docnumber: RFC10085
+date:
+- type: published
+  value: 2026-12
+contributor:
+- person:
+    name:
+      given:
+        forename:
+        - language:
+          - en
+          script:
+          - Latn
+          initial: J
+        formatted_initials:
+          content: J.
+          language:
+          - en
+          script:
+          - Latn
+      surname:
+        content: Haas
+        language:
+        - en
+        script:
+        - Latn
+      completename:
+        content: J. Haas
+        language:
+        - en
+        script:
+        - Latn
+  role:
+  - type: author
+- person:
+    name:
+      given:
+        forename:
+        - language:
+          - en
+          script:
+          - Latn
+          initial: W
+        formatted_initials:
+          content: W.
+          language:
+          - en
+          script:
+          - Latn
+      surname:
+        content: Henderickx
+        language:
+        - en
+        script:
+        - Latn
+      completename:
+        content: W. Henderickx
+        language:
+        - en
+        script:
+        - Latn
+  role:
+  - type: author
+- person:
+    name:
+      given:
+        forename:
+        - language:
+          - en
+          script:
+          - Latn
+          initial: A
+        formatted_initials:
+          content: A.
+          language:
+          - en
+          script:
+          - Latn
+      surname:
+        content: Simpson
+        language:
+        - en
+        script:
+        - Latn
+      completename:
+        content: A. Simpson
+        language:
+        - en
+        script:
+        - Latn
+  role:
+  - type: author
+- organization:
+    name:
+    - content: RFC Publisher
+  role:
+  - type: publisher
+- organization:
+    name:
+    - content: RFC Series
+  role:
+  - type: authorizer
+revdate: 2026-12
+language:
+- en
+script:
+- Latn
+abstract:
+- content: "<p>RFC 8955 defines an extension to BGP that allows for the dissemination
+    of traffic Flow Specifications. The primary application for many network operators
+    is the distribution of traffic filtering actions for Distributed Denial-of-Service
+    (DDoS) mitigation. RFC 8955 also defines a redirect-to-VRF (Virtual Routing and
+    Forwarding) action for policy-based forwarding. This mechanism can be difficult
+    to use, particularly in networks without Layer 3 VPN infrastructure.</p><p>This
+    document defines a new redirect-to-IP Flow Specification action that provides
+    a simpler method of policy-based forwarding. The details of the action, including
+    the IPv4 or IPv6 target address, are encoded in newly defined BGP extended communities
+    (see RFC 4360).</p>"
+  language:
+  - en
+  script:
+  - Latn
+  format: text/html
+series:
+- title:
+    content: RFC
+    format: text/plain
+  number: '10085'
+- type: stream
+  title:
+    content: IETF
+    format: text/plain
+keyword:
+- content: bgp
+- content: flowspec
+editorialgroup:
+- name: idr
+ext:
+  schema-version: v1.0.1
+  stream: IETF
